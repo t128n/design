@@ -29,6 +29,9 @@ Re-running `add @t128n/t128n` pulls theme changes into an app.
 bun install
 bun run dev              # specimen
 bun run registry:build   # writes public/r/*.json
+bun run check            # lint, format, types, build: run before pushing
 ```
+
+There is no GitHub Actions CI. Cloudflare Pages builds and deploys `main` through its Git integration: build command `bun run build`, output `dist`, environment variable `BUN_VERSION=1.4.2`. The registry ships inside the specimen at `/r/`.
 
 The specimen's `src/index.css` was produced by installing this registry into itself, so it matches what apps receive. After changing `registry.json`, rebuild and reinstall (`add @t128n/t128n` against a local server) to keep them in sync.
