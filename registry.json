@@ -8,7 +8,10 @@
       "type": "registry:style",
       "title": "t128n",
       "description": "The t128n design language: stock shadcn/ui neutral, graphite only, Geist and Geist Mono, tighter radius.",
-      "registryDependencies": ["@t128n/font-geist", "@t128n/font-geist-mono"],
+      "registryDependencies": [
+        "t128n/design/font-geist",
+        "t128n/design/font-geist-mono"
+      ],
       "cssVars": {
         "light": {
           "radius": "0.3125rem"
