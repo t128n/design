@@ -1,0 +1,78 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "t128n",
+  "homepage": "https://github.com/t128n/design",
+  "items": [
+    {
+      "name": "t128n",
+      "type": "registry:style",
+      "title": "t128n",
+      "description": "The t128n design language: stock shadcn/ui neutral, graphite only, Geist and Geist Mono, tighter radius.",
+      "registryDependencies": ["@t128n/font-geist", "@t128n/font-geist-mono"],
+      "cssVars": {
+        "light": {
+          "radius": "0.3125rem"
+        },
+        "dark": {
+          "sidebar-primary": "oklch(0.922 0 0)",
+          "sidebar-primary-foreground": "oklch(0.205 0 0)"
+        }
+      }
+    },
+    {
+      "name": "font-geist",
+      "type": "registry:font",
+      "title": "Geist",
+      "font": {
+        "family": "'Geist Variable', sans-serif",
+        "provider": "google",
+        "import": "Geist",
+        "variable": "--font-sans",
+        "subsets": ["latin"],
+        "dependency": "@fontsource-variable/geist"
+      }
+    },
+    {
+      "name": "font-geist-mono",
+      "type": "registry:font",
+      "title": "Geist Mono",
+      "font": {
+        "family": "'Geist Mono Variable', monospace",
+        "provider": "google",
+        "import": "Geist_Mono",
+        "variable": "--font-mono",
+        "subsets": ["latin"],
+        "dependency": "@fontsource-variable/geist-mono",
+        "selector": "code, kbd, pre, samp"
+      }
+    },
+    {
+      "name": "status-badge",
+      "type": "registry:component",
+      "title": "Status badge",
+      "description": "Soft status pills (success, warning, error, neutral) built on the stock Badge.",
+      "dependencies": ["cn"],
+      "registryDependencies": ["badge"],
+      "cssVars": {
+        "theme": {
+          "color-success": "var(--success)",
+          "color-warning": "var(--warning)"
+        },
+        "light": {
+          "success": "oklch(0.627 0.194 149.214)",
+          "warning": "oklch(0.666 0.179 58.318)"
+        },
+        "dark": {
+          "success": "oklch(0.792 0.209 151.711)",
+          "warning": "oklch(0.828 0.189 84.429)"
+        }
+      },
+      "files": [
+        {
+          "path": "registry/t128n/status-badge.tsx",
+          "type": "registry:component"
+        }
+      ]
+    }
+  ]
+}

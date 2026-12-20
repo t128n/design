@@ -5,3 +5,9 @@ pnpm-lock.yaml
 package-lock.json
 pnpm-lock.yaml
 yarn.lock
+
+# Written by the shadcn CLI; keep byte-identical to upstream
+src/components/ui/
+src/index.css
+dist/
+public/r/
